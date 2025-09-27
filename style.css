@@ -1,0 +1,83 @@
+#nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    background-color: rgb(13, 233, 10);
+    padding: 1%;
+    
+}
+#nav a{
+    text-decoration: none;
+    color: white;
+}
+#Home img{
+    width: 98vw;
+    height: 98vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: fixed;
+top: 1%;
+position: relative;
+}
+#Home h1{
+font-family: sans-serif;
+text-align: center;
+margin-top: 15%;
+position: absolute;
+z-index: 1;
+margin-left: 40%;
+color: rgb(11, 11, 185);
+font-weight: 900;
+background-image: rgba(255, 255, 255, 0.845);
+}
+#About{
+    display: flex;
+    font-family: cursive;
+    padding: 1%;
+}
+.img1{
+    width: 50vw;
+}
+.phg{
+    width: 50vw;
+}
+#About h1{
+    padding: 2%;
+}
+#Packages{
+    height: 50vh;
+    align-items: center;
+    display: flex;
+    justify-content: space-around;
+}
+#Packages img{
+    height: 180px;
+    width: auto;
+    margin-top: 10%;
+}
+.headers h1{
+    text-align: center;
+    text-transform: capitalize;
+    font-family: cursive;
+}
+#Pictures{
+   border: 5px solid rgb(15, 210, 15);
+}
+#Pictures img{
+      height: 200px;
+    width: auto;
+    opacity: 0.6;
+}
+#Contact{
+background-color: rgb(230, 199, 106);
+padding: 1%;
+}
+#Footer{
+    background-color: rgb(80, 197, 98);
+    text-align: center;
+    padding: 3%;
+    font-family: sans-serif;
+}
+body{
+    background-image: linear-gradient(rgba(2, 245, 2, 0.587),rgba(255, 166, 0, 0.541),rgba(0, 0, 0, 0.477));
+}
